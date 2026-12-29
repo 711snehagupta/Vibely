@@ -1,6 +1,6 @@
 import { useCallback, useEffect, useState } from "react";
 import { followsAPI, usersAPI } from "./api";
-import "./FindPeople.css";
+import "./findpeople.css";
 
 function initials(user) {
   const value = user?.full_name || user?.username || "V";
