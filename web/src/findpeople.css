@@ -1,0 +1,243 @@
+/* Dedicated Find People page. Existing Vibely layout and palette are preserved. */
+.find-people-page {
+  width: min(1000px, calc(100% - 40px));
+  margin: 32px auto 0;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  min-width: 0;
+}
+
+.find-people-heading,
+.find-people-section-heading {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.find-people-heading h1 {
+  margin: 5px 0 4px;
+  color: #fff;
+  font-family: 'Outfit', sans-serif;
+  font-size: 32px;
+}
+
+.find-people-heading p { margin: 0; }
+
+.find-people-search-panel { padding: 18px; }
+
+.find-people-search { display: flex; gap: 9px; }
+
+.find-people-search input {
+  flex: 1;
+  min-width: 0;
+  border: 1px solid #392843;
+  border-radius: 9px;
+  outline: none;
+  padding: 12px 14px;
+  background: #1b1324;
+  color: #fff;
+  font: inherit;
+  font-size: 12px;
+}
+
+.find-people-search input:focus {
+  border-color: #bd65d8;
+  box-shadow: 0 0 0 3px #b650d51c;
+}
+
+.find-people-search input::placeholder { color: #94839e; }
+
+.find-people-search button {
+  border: 0;
+  border-radius: 9px;
+  padding: 10px 18px;
+  background: linear-gradient(105deg, #ad4be3, #ef369f);
+  color: #fff;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.find-people-search button:disabled,
+.find-people-load-more-wrap button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.find-people-search .find-people-clear {
+  border: 1px solid #594264;
+  background: #1b1324;
+  color: #c7b4d0;
+}
+
+.find-people-section-heading h2 {
+  margin: 4px 0 0;
+  color: #fff;
+  font-family: 'Outfit', sans-serif;
+  font-size: 20px;
+}
+
+.find-people-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.find-person-card {
+  min-width: 0;
+  padding: 18px;
+  display: grid;
+  grid-template-columns: 54px minmax(0, 1fr);
+  align-items: center;
+  gap: 12px;
+}
+
+.find-person-avatar { width: 54px; height: 54px; font-size: 20px; }
+.find-person-details { min-width: 0; }
+
+.find-person-details h3 {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0;
+  color: #f7eff9;
+  font-family: 'Outfit', sans-serif;
+  font-size: 15px;
+  overflow-wrap: anywhere;
+}
+
+.find-person-verified {
+  display: inline-grid;
+  place-items: center;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #9f4fc5;
+  color: #fff;
+  font-family: Arial, sans-serif;
+  font-size: 10px;
+}
+
+.find-person-username { margin: 3px 0 0; color: #a995b3; font-size: 11px; }
+.find-person-bio { margin: 7px 0 0; color: #cbbbd3; font-size: 11px; line-height: 1.5; overflow-wrap: anywhere; }
+
+.find-person-card .follow-button {
+  grid-column: 2;
+  justify-self: start;
+  margin: 0;
+  min-width: 92px;
+  padding: 8px 12px;
+  font-size: 11px;
+}
+
+.find-people-load-more-wrap { display: flex; justify-content: center; padding: 4px 0 16px; }
+
+/* Light theme contrast fixes: keep headings readable on the pale background. */
+.theme-light .find-people-heading h1,
+.theme-light .find-people-section-heading h2 { color: #321b3a; }
+
+.theme-light .find-people-heading .feed-eyebrow,
+.theme-light .find-people-section-heading .feed-eyebrow { color: #a13bb8; }
+
+.theme-light .find-person-details h3 { color: #321b3a; }
+.theme-light .find-person-username { color: #76647e; }
+.theme-light .find-person-bio { color: #66536f; }
+
+.theme-light .find-person-card .follow-button {
+  border: 1px solid transparent;
+  background: linear-gradient(105deg, #ad4be3, #e735a0);
+  color: #fff;
+  box-shadow: 0 4px 12px #bd65d833;
+}
+
+.theme-light .find-person-card .follow-button:hover { filter: brightness(1.06); }
+
+.theme-light .find-person-card .follow-button.following {
+  border-color: #d9c2e4;
+  background: #f3eafa;
+  color: #673477;
+  box-shadow: none;
+}
+
+@media (max-width: 760px) {
+  .find-people-grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 580px) {
+  .find-people-page { width: calc(100% - 24px); margin-top: 18px; gap: 16px; }
+  .find-people-heading h1 { font-size: 27px; }
+  .find-people-search { flex-wrap: wrap; }
+  .find-people-search input { flex-basis: 100%; }
+  .find-person-card { padding: 15px; }
+  .find-people-section-heading h2 { font-size: 17px; }
+}
+
+/* Strong, scoped light-theme overrides for Find People. */
+main.vibely-home.theme-light .find-people-heading h1,
+main.vibely-home.theme-light .find-people-section-heading h2 {
+  color: #321b3a !important;
+}
+
+main.vibely-home.theme-light .find-people-heading p,
+main.vibely-home.theme-light .find-people-section-heading p,
+main.vibely-home.theme-light .find-person-username {
+  color: #76647e !important;
+}
+
+main.vibely-home.theme-light .find-people-heading .feed-eyebrow,
+main.vibely-home.theme-light .find-people-section-heading .feed-eyebrow {
+  color: #a13bb8 !important;
+}
+
+main.vibely-home.theme-light .find-people-search input,
+main.vibely-home.theme-light .find-people-search input[type="search"] {
+  background: #ffffff !important;
+  color: #321b3a !important;
+  border: 1px solid #dfc9e8 !important;
+  caret-color: #963bb3;
+  color-scheme: light;
+}
+
+main.vibely-home.theme-light .find-people-search input::placeholder {
+  color: #8b7a93 !important;
+  opacity: 1;
+}
+
+main.vibely-home.theme-light .find-people-search input:focus {
+  border-color: #b64bd0 !important;
+  box-shadow: 0 0 0 3px #b64bd022 !important;
+}
+
+main.vibely-home.theme-light .find-people-search button:not(.find-people-clear),
+main.vibely-home.theme-light .find-person-card .follow-button:not(.following) {
+  border: 1px solid #c64acb !important;
+  background: linear-gradient(105deg, #a943d5 0%, #e735a0 100%) !important;
+  color: #ffffff !important;
+  box-shadow: 0 4px 12px #bd65d833;
+}
+
+main.vibely-home.theme-light .find-people-search .find-people-clear {
+  background: #f3eafa !important;
+  color: #673477 !important;
+  border: 1px solid #d9c2e4 !important;
+}
+
+main.vibely-home.theme-light .find-person-card .follow-button.following {
+  border: 1px solid #d9c2e4 !important;
+  background: #f3eafa !important;
+  color: #673477 !important;
+  box-shadow: none !important;
+}
+
+
+.find-people-total {
+  display: none !important;
+}
+
+main.find-people-page .find-people-heading .find-people-total {
+  display: none !important;
+  visibility: hidden !important;
+}

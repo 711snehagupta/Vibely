@@ -1,0 +1,1454 @@
+.vibely-home {
+  min-height: 100vh;
+  color: #fff;
+  background:
+    radial-gradient(circle at 10% 0%, #281034 0%, transparent 30%),
+    radial-gradient(circle at 95% 95%, #24102f 0%, transparent 30%),
+    #080510;
+  font-family: 'Poppins', sans-serif;
+  padding-bottom: 48px;
+}
+
+.home-header {
+  min-height: 76px;
+  padding: 14px max(24px, calc((100vw - 1180px) / 2));
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  border-bottom: 1px solid #35203d;
+  background: #100a19eF;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  backdrop-filter: blur(14px);
+}
+
+.home-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+  color: #fff;
+  text-decoration: none;
+  font-family: 'Outfit', sans-serif;
+  font-size: 27px;
+  font-weight: 800;
+  letter-spacing: -0.7px;
+}
+
+.home-logo {
+  width: 39px;
+  height: 39px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #d98af5, #8836c2);
+  box-shadow: 0 6px 18px #c15be44a;
+  font-size: 22px;
+}
+
+.home-header-right {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+}
+
+.home-welcome,
+.muted {
+  color: #ad9bb8;
+  font-size: 12px;
+}
+
+.home-logout,
+.refresh-button {
+  border: 1px solid #694077;
+  border-radius: 9px;
+  background: #1b1225;
+  color: #f1c5f1;
+  padding: 9px 15px;
+  font: inherit;
+  font-size: 12px;
+  cursor: pointer;
+}
+
+.home-layout {
+  width: min(1180px, calc(100% - 40px));
+  margin: 32px auto 0;
+  display: grid;
+  grid-template-columns: 310px minmax(0, 1fr);
+  gap: 24px;
+  align-items: start;
+}
+
+.home-sidebar,
+.home-main,
+.feed-list {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  min-width: 0;
+}
+
+.home-panel {
+  border: 1px solid #38213f;
+  border-radius: 17px;
+  background: #100a19;
+  box-shadow: 0 16px 42px #0004;
+}
+
+.profile-panel {
+  padding: 24px 20px;
+  text-align: center;
+}
+
+.home-avatar {
+  flex: 0 0 auto;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  border-radius: 50%;
+  color: #fff;
+  background: linear-gradient(135deg, #b34cdb, #e33a9f);
+  font-family: 'Outfit', sans-serif;
+  font-weight: 700;
+}
+
+.home-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.large-avatar {
+  width: 76px;
+  height: 76px;
+  margin: 0 auto 13px;
+  font-size: 30px;
+}
+
+.small-avatar {
+  width: 42px;
+  height: 42px;
+  font-size: 17px;
+}
+
+.profile-panel h2,
+.composer-heading h2,
+.feed-state h2 {
+  margin: 0;
+  color: #fff;
+  font-family: 'Outfit', sans-serif;
+  font-size: 19px;
+}
+
+.profile-panel .muted {
+  margin: 5px 0 0;
+}
+
+.profile-bio {
+  margin: 14px 0 0;
+  color: #d8c8df;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.profile-stats {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  border-top: 1px solid #34243e;
+  margin-top: 20px;
+  padding-top: 15px;
+}
+
+.profile-stats div {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.profile-stats strong {
+  color: #f1a2e5;
+  font-size: 18px;
+}
+
+.profile-stats span {
+  color: #a995b3;
+  font-size: 11px;
+}
+
+.search-panel {
+  padding: 19px;
+}
+
+.search-panel h3 {
+  margin: 0 0 13px;
+  font-family: 'Outfit', sans-serif;
+  font-size: 17px;
+}
+
+.user-search {
+  display: flex;
+  gap: 7px;
+}
+
+.user-search input,
+.composer-bottom input,
+.comment-form input,
+.create-post-form textarea,
+.composer-bottom select {
+  min-width: 0;
+  border: 1px solid #392843;
+  border-radius: 9px;
+  outline: none;
+  background: #1b1324;
+  color: #fff;
+  font: inherit;
+  font-size: 12px;
+}
+
+.user-search input {
+  width: 100%;
+  padding: 10px;
+}
+
+.user-search input:focus,
+.composer-bottom input:focus,
+.comment-form input:focus,
+.create-post-form textarea:focus {
+  border-color: #bd65d8;
+}
+
+.user-search button,
+.composer-bottom button,
+.comment-form button {
+  border: 0;
+  border-radius: 9px;
+  padding: 10px 13px;
+  background: linear-gradient(105deg, #ad4be3, #ef369f);
+  color: #fff;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.user-search button:disabled,
+.composer-bottom button:disabled,
+.comment-form button:disabled,
+.follow-button:disabled,
+.post-action:disabled,
+.refresh-button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.search-results {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 17px;
+}
+
+.search-user {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.search-user-copy,
+.post-author-copy {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+
+.search-user-copy strong,
+.post-author-copy strong {
+  color: #f7eff9;
+  font-size: 12px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.search-user-copy span,
+.post-author-copy span {
+  color: #9c89a8;
+  font-size: 10px;
+}
+
+.follow-button {
+  margin-left: auto;
+  border: 1px solid #b65bcf;
+  border-radius: 8px;
+  padding: 7px 9px;
+  background: #261332;
+  color: #f0b5ec;
+  font: inherit;
+  font-size: 10px;
+  cursor: pointer;
+}
+
+.follow-button.following {
+  border-color: #594264;
+  background: #1b1324;
+  color: #b9a9c2;
+}
+
+.search-empty {
+  margin: 12px 0 0;
+}
+
+.composer-panel {
+  padding: 21px;
+}
+
+.composer-heading {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 17px;
+}
+
+.composer-heading p {
+  margin: 3px 0 0;
+}
+
+.create-post-form textarea {
+  display: block;
+  width: 100%;
+  padding: 13px;
+  resize: vertical;
+  line-height: 1.5;
+}
+
+.composer-bottom {
+  display: flex;
+  gap: 9px;
+  margin-top: 11px;
+}
+
+.composer-bottom input {
+  flex: 1;
+  padding: 10px 12px;
+}
+
+.composer-bottom select {
+  padding: 0 8px;
+}
+
+.composer-note {
+  margin: 9px 0 0;
+  color: #82718d;
+  font-size: 10px;
+}
+
+.home-error {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 15px;
+  border: 1px solid #873e5c;
+  border-radius: 10px;
+  background: #321321;
+  color: #ffc2d4;
+  font-size: 12px;
+}
+
+.home-error button {
+  border: 0;
+  background: transparent;
+  color: inherit;
+  font-size: 18px;
+  cursor: pointer;
+}
+
+.feed-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: end;
+  gap: 15px;
+  margin-top: 4px;
+}
+
+.feed-eyebrow {
+  color: #d78cda;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.feed-heading h1 {
+  margin: 4px 0 0;
+  color: #fff;
+  font-family: 'Outfit', sans-serif;
+  font-size: 29px;
+}
+
+.post-card {
+  padding: 19px;
+}
+
+.post-author-row {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+
+.post-delete {
+  margin-left: auto;
+  border: 0;
+  background: transparent;
+  color: #b89bbd;
+  font: inherit;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.post-caption {
+  margin: 17px 0;
+  color: #eee5f0;
+  font-size: 13px;
+  line-height: 1.7;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+.post-media {
+  display: block;
+  width: 100%;
+  max-height: 570px;
+  border: 1px solid #392843;
+  border-radius: 12px;
+  background: #080510;
+  object-fit: contain;
+}
+
+.post-media-link {
+  display: inline-block;
+  color: #e99de7;
+  font-size: 12px;
+  margin: 8px 0;
+}
+
+.post-actions {
+  display: flex;
+  gap: 10px;
+  border-top: 1px solid #34243e;
+  margin-top: 16px;
+  padding-top: 12px;
+}
+
+.post-action {
+  border: 0;
+  border-radius: 8px;
+  padding: 8px 11px;
+  background: #1b1324;
+  color: #c7b4d0;
+  font: inherit;
+  font-size: 11px;
+  cursor: pointer;
+}
+
+.post-action.liked {
+  background: #38152f;
+  color: #ff91ce;
+}
+
+.comments-area {
+  border-top: 1px solid #34243e;
+  margin-top: 14px;
+  padding-top: 13px;
+}
+
+.comments-area > .muted {
+  margin: 0 0 12px;
+}
+
+.comments-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-bottom: 13px;
+}
+
+.comment-row {
+  display: flex;
+  gap: 8px;
+  align-items: baseline;
+  color: #d8c9de;
+  font-size: 11px;
+  overflow-wrap: anywhere;
+}
+
+.comment-row strong {
+  color: #e7a1e6;
+  white-space: nowrap;
+}
+
+.comment-form {
+  display: flex;
+  gap: 8px;
+}
+
+.comment-form input {
+  flex: 1;
+  padding: 10px 12px;
+}
+
+.feed-state {
+  padding: 34px 22px;
+  text-align: center;
+  color: #ae9bb9;
+  font-size: 12px;
+}
+
+.feed-state p {
+  margin: 8px 0 0;
+}
+
+@media (max-width: 850px) {
+  .home-layout {
+    grid-template-columns: 1fr;
+  }
+
+  .home-sidebar {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: start;
+  }
+}
+
+@media (max-width: 580px) {
+  .home-header {
+    padding: 12px 16px;
+  }
+
+  .home-layout {
+    width: calc(100% - 24px);
+    margin-top: 16px;
+  }
+
+  .home-sidebar {
+    display: flex;
+  }
+
+  .home-welcome {
+    display: none;
+  }
+
+  .composer-panel,
+  .post-card {
+    padding: 15px;
+  }
+
+  .composer-bottom {
+    flex-wrap: wrap;
+  }
+
+  .composer-bottom input {
+    flex-basis: 100%;
+  }
+
+  .composer-bottom select {
+    min-height: 38px;
+  }
+
+  .feed-heading h1 {
+    font-size: 25px;
+  }
+}
+
+
+/* Media upload preview: additive styles only; existing Home UI styles remain unchanged. */
+.media-preview {
+  margin-top: 14px;
+}
+
+.media-preview-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  flex-wrap: wrap;
+  margin-top: 8px;
+}
+
+.media-preview-footer .composer-note {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+
+/* Profile editor additions. Existing Home Feed styling above is unchanged. */
+.profile-edit-trigger {
+  width: 100%;
+  margin-top: 16px;
+  border: 1px solid #694077;
+  border-radius: 9px;
+  padding: 9px 12px;
+  background: #1b1225;
+  color: #f1c5f1;
+  font: inherit;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.profile-edit-trigger:hover,
+.profile-photo-button:hover,
+.profile-save-button:hover {
+  filter: brightness(1.12);
+}
+
+.profile-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 50;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: #05030bd9;
+  backdrop-filter: blur(8px);
+}
+
+.profile-modal {
+  width: min(100%, 500px);
+  max-height: min(90vh, 760px);
+  overflow-y: auto;
+  border: 1px solid #54335f;
+  border-radius: 18px;
+  padding: 24px;
+  background: #100a19;
+  box-shadow: 0 24px 80px #0009;
+  color: #fff;
+}
+
+.profile-modal-heading {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 22px;
+}
+
+.profile-modal-heading h2 {
+  margin: 0;
+  font-family: 'Outfit', sans-serif;
+  font-size: 22px;
+}
+
+.profile-modal-heading p {
+  margin: 5px 0 0;
+  color: #ad9bb8;
+  font-size: 11px;
+}
+
+.profile-modal-close {
+  width: 32px;
+  height: 32px;
+  border: 1px solid #493254;
+  border-radius: 9px;
+  background: #1b1324;
+  color: #e9c6ed;
+  font-size: 21px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.profile-photo-editor {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 20px;
+  padding: 14px;
+  border: 1px solid #34243e;
+  border-radius: 12px;
+  background: #160e20;
+}
+
+.profile-edit-avatar {
+  width: 76px;
+  height: 76px;
+  flex: 0 0 76px;
+  font-size: 28px;
+}
+
+.profile-photo-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 5px;
+  min-width: 0;
+}
+
+.profile-photo-actions strong {
+  font-size: 12px;
+}
+
+.profile-photo-actions span {
+  color: #9d8ba8;
+  font-size: 10px;
+}
+
+.profile-photo-button {
+  margin-top: 4px;
+  border: 1px solid #694077;
+  border-radius: 8px;
+  padding: 7px 11px;
+  background: #261332;
+  color: #f0b5ec;
+  font: inherit;
+  font-size: 10px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.profile-edit-form {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.profile-edit-field {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  color: #e9ddec;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.profile-edit-field input,
+.profile-edit-field textarea {
+  width: 100%;
+  min-width: 0;
+  border: 1px solid #392843;
+  border-radius: 9px;
+  outline: none;
+  padding: 11px 12px;
+  background: #1b1324;
+  color: #fff;
+  font: inherit;
+  font-size: 12px;
+  font-weight: 400;
+}
+
+.profile-edit-field textarea {
+  resize: vertical;
+  line-height: 1.5;
+}
+
+.profile-edit-field input:focus,
+.profile-edit-field textarea:focus {
+  border-color: #bd65d8;
+  box-shadow: 0 0 0 3px #b650d51c;
+}
+
+.profile-edit-field input::placeholder,
+.profile-edit-field textarea::placeholder {
+  color: #94839e;
+}
+
+.profile-edit-field small {
+  align-self: flex-end;
+  color: #82718d;
+  font-size: 10px;
+  font-weight: 400;
+}
+
+.profile-edit-error {
+  margin: 0;
+  border: 1px solid #873e5c;
+  border-radius: 9px;
+  padding: 10px 12px;
+  background: #321321;
+  color: #ffc2d4;
+  font-size: 11px;
+}
+
+.profile-edit-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 9px;
+  margin-top: 5px;
+}
+
+.profile-cancel-button,
+.profile-save-button {
+  border-radius: 9px;
+  padding: 10px 14px;
+  font: inherit;
+  font-size: 11px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.profile-cancel-button {
+  border: 1px solid #594264;
+  background: #1b1324;
+  color: #c7b4d0;
+}
+
+.profile-save-button {
+  border: 0;
+  background: linear-gradient(105deg, #ad4be3, #ef369f);
+  color: #fff;
+}
+
+.profile-modal button:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+@media (max-width: 580px) {
+  .profile-modal {
+    padding: 18px;
+  }
+
+  .profile-photo-editor {
+    align-items: flex-start;
+  }
+}
+
+
+/* Light theme: preserves Vibely layout and accent styling. */
+.home-theme-toggle {
+  border: 1px solid #694077;
+  border-radius: 9px;
+  background: #1b1225;
+  color: #f1c5f1;
+  padding: 9px 15px;
+  font: inherit;
+  font-size: 12px;
+  cursor: pointer;
+}
+.theme-light {
+  color: #24152b;
+  background: radial-gradient(circle at 10% 0%, #f5e5fb 0%, transparent 34%), radial-gradient(circle at 95% 95%, #eee2fa 0%, transparent 32%), #f8f5fb;
+}
+.theme-light .home-header { background: #ffffffed; border-bottom-color: #e6d9ec; }
+.theme-light .home-brand { color: #30183a; }
+.theme-light .home-welcome, .theme-light .muted { color: #76647e; }
+.theme-light .home-panel,
+.theme-light .profile-panel,
+.theme-light .find-people-search-panel,
+.theme-light .find-person-card,
+.theme-light .profile-page-card,
+.theme-light .composer-panel,
+.theme-light .feed-card,
+.theme-light .profile-modal { background: #fff; color: #2d1c34; border-color: #e5d8eb; box-shadow: 0 12px 32px #4b28500d; }
+.theme-light .home-panel h1,
+.theme-light .home-panel h2,
+.theme-light .home-panel h3,
+.theme-light .find-person-details h3 { color: #321b3a; }
+.theme-light .home-panel p,
+.theme-light .find-person-username,
+.theme-light .profile-page-copy p { color: #76647e; }
+.theme-light input,
+.theme-light textarea,
+.theme-light select { background: #fff; color: #2d1c34; border-color: #dfd1e6; }
+.theme-light .home-logout,
+.theme-light .refresh-button,
+.theme-light .home-theme-toggle { background: #f3eafa; color: #673477; border-color: #d9c2e4; }
+.theme-light .bottom-navigation { background: #ffffffed; border-color: #e6d9ec; }
+.theme-light .bottom-navigation-item { color: #806b89; }
+.theme-light .bottom-navigation-item.active { color: #963bb3; }
+.theme-light .feed-state { color: #76647e; }
+
+/* Light theme refinements for every page, including Messages. */
+.theme-light .messages-page { color: #2d1c34; }
+.theme-light .messages-page-heading h1 { color: #321b3a; }
+.theme-light .messages-subtitle,
+.theme-light .messages-muted,
+.theme-light .messages-footnote { color: #76647e; }
+.theme-light .messages-workspace {
+  background: #fff;
+  border-color: #e5d8eb;
+  box-shadow: 0 18px 45px #4b285014;
+}
+.theme-light .messages-sidebar,
+.theme-light .messages-chat-panel,
+.theme-light .messages-new-panel {
+  background: #fff;
+  color: #2d1c34;
+}
+.theme-light .messages-sidebar { border-right-color: #eadfed; }
+.theme-light .messages-list-heading,
+.theme-light .messages-new-heading { color: #321b3a; }
+.theme-light .messages-list-heading h2,
+.theme-light .messages-new-heading strong,
+.theme-light .messages-chat-header h2,
+.theme-light .messages-empty-chat h2 { color: #321b3a; }
+.theme-light .messages-conversation {
+  color: #321b3a;
+  border-top-color: #eee5f1;
+  background: #fff;
+}
+.theme-light .messages-conversation:hover,
+.theme-light .messages-conversation.active { background: #f8effb; }
+.theme-light .messages-conversation-copy strong,
+.theme-light .messages-user-copy strong { color: #321b3a; }
+.theme-light .messages-conversation-copy span,
+.theme-light .messages-user-copy span,
+.theme-light .messages-conversation small,
+.theme-light .messages-chat-header p,
+.theme-light .messages-empty-chat p { color: #806d88; }
+.theme-light .messages-chat-header,
+.theme-light .messages-add-member-panel { background: #fff; border-color: #eadfed; color: #321b3a; }
+.theme-light .messages-chat-type { color: #a13bb8; }
+.theme-light .messages-empty-icon { background: #f7eafa; border-color: #e3c9ec; color: #a13bb8; }
+.theme-light .messages-bubble,
+.theme-light .messages-message-bubble { color: #321b3a; }
+.theme-light .messages-outline-button,
+.theme-light .messages-attach-button,
+.theme-light .messages-small-button {
+  background: #f5eafa;
+  color: #673477;
+  border-color: #dfc9e8;
+}
+.theme-light .messages-selected-users button { background: #f5eafa; color: #673477; border-color: #dfc9e8; }
+.theme-light .messages-input { background: #fff; color: #2d1c34; border-color: #dfd1e6; }
+.theme-light .messages-input::placeholder { color: #9b8aa2; }
+.theme-light .messages-error { background: #fff0f3; color: #8d2947; border-color: #efc7d3; }
+.theme-light .bottom-navigation { background: #ffffffed; border-color: #e6d9ec; }
+.theme-light .bottom-navigation-item { color: #806b89; }
+.theme-light .bottom-navigation-item.active { color: #fff; }
+.theme-light .bottom-navigation-label { display: inline-flex; align-items: center; justify-content: center; gap: 6px; }
+.theme-light .bottom-navigation-unread-badge { color: #fff; }
+
+/* Profile and feed text/button contrast in Light Theme */
+.theme-light .profile-page-edit {
+  background: linear-gradient(110deg, #b43ed0, #e72f9d);
+  border-color: transparent;
+  color: #ffffff;
+  box-shadow: 0 7px 18px #c34ab533;
+}
+
+.theme-light .profile-page-edit:hover {
+  filter: brightness(1.06);
+}
+
+.theme-light .post-author-copy strong {
+  color: #321b3a;
+}
+
+.theme-light .post-author-copy span {
+  color: #806d88;
+}
+
+
+/* Additive fix: make profile post/follower/following counts readable in Light Theme. */
+.theme-light .profile-page .profile-page-stats,
+.theme-light .profile-page .profile-page-stats span {
+  color: #4b2858 !important;
+  opacity: 1;
+}
+
+.theme-light .profile-page .profile-page-stats strong {
+  color: #6f238b !important;
+  opacity: 1;
+  font-weight: 700;
+}
+/* Additive fix: Edit Profile modal text visibility in Light Theme */
+main.vibely-home.theme-light .profile-modal {
+  color: #321b3a;
+}
+
+main.vibely-home.theme-light .profile-modal-heading h2 {
+  color: #321b3a !important;
+}
+
+main.vibely-home.theme-light .profile-modal-heading p {
+  color: #76647e !important;
+}
+
+main.vibely-home.theme-light .profile-edit-field {
+  color: #594263 !important;
+}
+
+main.vibely-home.theme-light .profile-photo-actions strong {
+  color: #f7eff9 !important;
+}
+
+main.vibely-home.theme-light .profile-photo-actions span {
+  color: #c7b4d0 !important;
+}
+
+main.vibely-home.theme-light .profile-edit-field small {
+  color: #76647e !important;
+}
+
+main.vibely-home.theme-light .profile-edit-field input,
+main.vibely-home.theme-light .profile-edit-field textarea {
+  background: #ffffff !important;
+  color: #321b3a !important;
+  border-color: #dfc9e8 !important;
+}
+
+main.vibely-home.theme-light .profile-modal-close {
+  background: #1b1324;
+  color: #ffffff;
+}
+
+/* Light theme: profile photo box and close button refinement */
+main.vibely-home.theme-light .profile-photo-editor {
+  background: linear-gradient(120deg, #f5eafa, #fcecf6) !important;
+  border: 1px solid #e7cbed !important;
+  border-radius: 14px;
+  padding: 14px;
+}
+
+main.vibely-home.theme-light .profile-photo-actions strong {
+  color: #321b3a !important;
+}
+
+main.vibely-home.theme-light .profile-photo-actions span {
+  color: #76647e !important;
+}
+
+main.vibely-home.theme-light .profile-modal-close {
+  background: linear-gradient(105deg, #a943d5, #e735a0) !important;
+  border: 1px solid #c64acb !important;
+  color: #ffffff !important;
+  box-shadow: 0 4px 12px #bd65d833;
+}
+
+main.vibely-home.theme-light .profile-modal-close:hover {
+  filter: brightness(1.08);
+}
+
+/* Light theme: Choose Photo button color fix */
+.theme-light .profile-photo-button {
+  background: linear-gradient(105deg, #ad4be3, #ef369f) !important;
+  border: 1px solid #c64acb !important;
+  color: #ffffff !important;
+  box-shadow: 0 4px 12px #bd65d833;
+}
+
+.theme-light .profile-photo-button:hover {
+  filter: brightness(1.08);
+}
+
+/* Fix selected conversation colour in Messages - Light Theme */
+main.vibely-home.theme-light .messages-conversation,
+main.vibely-home.theme-light .messages-conversation.active,
+main.vibely-home.theme-light .messages-conversation:hover {
+  background: #f5eafa !important;
+  color: #321b3a !important;
+  border-color: #eadfed !important;
+}
+
+main.vibely-home.theme-light .messages-conversation.active strong,
+main.vibely-home.theme-light .messages-conversation.active span,
+main.vibely-home.theme-light .messages-conversation.active small {
+  color: #321b3a !important;
+}
+
+/* Light theme: distinguish unread and read conversations */
+main.vibely-home.theme-light .messages-conversation.unread {
+  background: #f3e5fa !important;
+  border-color: #ead7f2 !important;
+}
+
+main.vibely-home.theme-light .messages-conversation.unread
+.messages-conversation-copy strong,
+main.vibely-home.theme-light .messages-conversation.unread
+.messages-conversation-copy span {
+  color: #321b3a !important;
+  font-weight: 700 !important;
+}
+
+main.vibely-home.theme-light .messages-conversation:not(.unread) {
+  background: #ffffff !important;
+}
+
+main.vibely-home.theme-light .messages-conversation:not(.unread)
+.messages-conversation-copy strong {
+  color: #321b3a !important;
+  font-weight: 600 !important;
+}
+
+main.vibely-home.theme-light .messages-conversation:not(.unread)
+.messages-conversation-copy span {
+  color: #806d88 !important;
+  font-weight: 400 !important;
+}
+
+
+/* Notification system restoration: styling only; existing layout and behavior unchanged. */
+.notification-bell-button {
+  position: relative;
+  width: 42px;
+  height: 42px;
+  display: grid;
+  place-items: center;
+  flex: 0 0 auto;
+  border: 1px solid #694077;
+  border-radius: 9px;
+  background: #1b1225;
+  color: #f1c5f1;
+  cursor: pointer;
+}
+.notification-bell-button svg {
+  width: 21px;
+  height: 21px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+.notification-bell-button:hover {
+  border-color: #bd65d8;
+  filter: brightness(1.12);
+}
+.notification-count-badge {
+  position: absolute;
+  top: -5px;
+  right: -5px;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 5px;
+  display: grid;
+  place-items: center;
+  border: 2px solid #100a19;
+  border-radius: 999px;
+  background: #e638a8;
+  color: #fff;
+  font-size: 10px;
+  font-weight: 700;
+  line-height: 1;
+}
+.notifications-page {
+  width: min(900px, calc(100% - 40px));
+  margin: 30px auto 90px;
+}
+.notifications-panel {
+  padding: 22px;
+}
+.notifications-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+.notifications-heading h1 {
+  margin: 5px 0;
+  color: #fff;
+  font-family: 'Outfit', sans-serif;
+  font-size: 27px;
+}
+.notifications-heading p {
+  margin: 0;
+}
+.notifications-heading-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.notifications-mark-all,
+.refresh-button {
+  border: 1px solid #694077;
+  border-radius: 9px;
+  padding: 9px 12px;
+  background: #1b1225;
+  color: #f1c5f1;
+  font: inherit;
+  font-size: 11px;
+  cursor: pointer;
+}
+.notifications-mark-all:disabled {
+  opacity: .5;
+  cursor: not-allowed;
+}
+.notifications-list {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+.notification-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border: 1px solid #38213f;
+  border-radius: 11px;
+  background: #160e20;
+  padding: 9px;
+}
+.notification-item.is-unread {
+  border-color: #754486;
+  background: #21132b;
+}
+.notification-open-button {
+  min-width: 0;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 11px;
+  border: 0;
+  padding: 4px;
+  background: transparent;
+  color: inherit;
+  text-align: left;
+  font: inherit;
+  cursor: pointer;
+}
+.notification-type-icon {
+  width: 30px;
+  height: 30px;
+  flex: 0 0 30px;
+  display: grid;
+  place-items: center;
+  border-radius: 50%;
+  background: #32183c;
+  color: #f1a2e5;
+  font-size: 15px;
+}
+.notification-avatar {
+  width: 38px;
+  height: 38px;
+  flex: 0 0 38px;
+  display: grid;
+  place-items: center;
+  overflow: hidden;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #b34cdb, #e33a9f);
+  color: #fff;
+  font-weight: 700;
+}
+.notification-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.notification-copy {
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+.notification-copy strong {
+  color: #f7eff9;
+  font-size: 12px;
+}
+.notification-copy span {
+  color: #c7b4d0;
+  font-size: 11px;
+}
+.notification-copy small {
+  color: #9c89a8;
+  font-size: 10px;
+}
+.notification-unread-dot {
+  width: 8px;
+  height: 8px;
+  flex: 0 0 8px;
+  border-radius: 50%;
+  background: #e638a8;
+}
+.notification-delete-button {
+  width: 30px;
+  height: 30px;
+  border: 0;
+  border-radius: 7px;
+  background: transparent;
+  color: #b89bbd;
+  font-size: 19px;
+  cursor: pointer;
+}
+.notifications-empty {
+  padding: 35px 15px;
+  color: #ad9bb8;
+  text-align: center;
+  font-size: 12px;
+}
+.notifications-empty h2 {
+  margin: 10px 0 5px;
+  color: #fff;
+  font-family: 'Outfit', sans-serif;
+}
+.notifications-empty p {
+  margin: 0;
+}
+.notifications-empty-icon {
+  color: #d78cda;
+  font-size: 27px;
+}
+.notifications-error {
+  margin-bottom: 12px;
+  color: #ffc2d4;
+  font-size: 12px;
+}
+.theme-light .notification-bell-button,
+.theme-light .notifications-mark-all,
+.theme-light .refresh-button {
+  background: #f3eafa;
+  color: #673477;
+  border-color: #d9c2e4;
+}
+.theme-light .notification-count-badge {
+  border-color: #fff;
+}
+.theme-light .notifications-heading h1,
+.theme-light .notification-copy strong,
+.theme-light .notifications-empty h2 {
+  color: #321b3a;
+}
+.theme-light .notification-item {
+  background: #fff;
+  border-color: #e5d8eb;
+}
+.theme-light .notification-item.is-unread {
+  background: #f8effb;
+  border-color: #d9c2e4;
+}
+.theme-light .notification-copy span {
+  color: #594263;
+}
+.theme-light .notification-copy small,
+.theme-light .notifications-empty {
+  color: #76647e;
+}
+@media (max-width: 580px) {
+  .home-header-right { gap: 9px; }
+  .notification-bell-button { width: 38px; height: 38px; }
+  .notifications-page { width: calc(100% - 24px); margin-top: 16px; }
+  .notifications-panel { padding: 15px; }
+  .notifications-heading { align-items: flex-start; flex-direction: column; }
+  .notifications-heading-actions { width: 100%; flex-wrap: wrap; }
+}
+
+
+/* Followers and Following list - additive styles only */
+.profile-stat-button {
+  appearance: none;
+  border: 0;
+  padding: 0;
+  margin: 0;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: baseline;
+  gap: 4px;
+}
+.profile-stat-button strong { color: inherit; }
+.profile-stat-button:hover { color: #c85be2; }
+.connections-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-height: min(62vh, 520px);
+  overflow-y: auto;
+  padding-right: 4px;
+}
+.connection-user-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #34243e;
+  border-radius: 12px;
+  background: #160e20;
+  color: #f4eafa;
+  text-align: left;
+  cursor: pointer;
+}
+.connection-user-row:hover {
+  border-color: #a94cc8;
+  background: #21132b;
+}
+.connection-user-copy {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  min-width: 0;
+}
+.connection-user-copy strong { font-size: 13px; }
+.connection-user-copy small {
+  color: #ad9bb8;
+  font-size: 11px;
+}
+.theme-light .profile-stat-button { color: #4b2858; }
+.theme-light .connection-user-row {
+  border-color: #eadced;
+  background: #fff;
+  color: #302039;
+}
+.theme-light .connection-user-row:hover {
+  border-color: #b64ccf;
+  background: #fff8ff;
+}
+.theme-light .connection-user-copy small { color: #806b88; }
+
+
+/* Light theme: improve Like and Comments button contrast */
+main.vibely-home.theme-light .post-action {
+  background: #f3eafa !important;
+  color: #673477 !important;
+  border: 1px solid #dfc9e8 !important;
+}
+
+main.vibely-home.theme-light .post-action:hover {
+  background: #ead8f4 !important;
+  border-color: #c98bdb !important;
+}
+
+main.vibely-home.theme-light .post-action.liked {
+  background: linear-gradient(105deg, #ad4be3, #ef369f) !important;
+  border-color: transparent !important;
+  color: #ffffff !important;
+}
+
+main.vibely-home.theme-light .post-action:disabled {
+  opacity: 0.55;
+}
+
+
+/* Notifications back button */
+.notifications-back-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin: 0 0 14px;
+  padding: 8px 12px;
+  border: 1px solid #694077;
+  border-radius: 9px;
+  background: #1b1225;
+  color: #f1c5f1;
+  font: inherit;
+  font-size: 12px;
+  cursor: pointer;
+  transition: background 0.18s ease, border-color 0.18s ease;
+}
+
+.notifications-back-button:hover {
+  border-color: #b85bd1;
+  background: #2a1735;
+}
+
+/* Light theme: notification type bubbles should match the light UI. */
+.theme-light .notification-type-icon {
+  background: #f1e2f7;
+  color: #8b3da5;
+  border: 1px solid #e3cce9;
+}
+
+.theme-light .notifications-back-button {
+  background: #f7effa;
+  color: #633477;
+  border-color: #dfc8e8;
+}
+
+.theme-light .notifications-back-button:hover {
+  background: #eedcf4;
+  border-color: #c99bd8;
+}
