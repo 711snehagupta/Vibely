@@ -6,7 +6,7 @@ import {
   messagesAPI,
   apiRequest,
 } from "./api";
-import "./Messages.css";
+import "./messages.css";
 
 function userLabel(user) {
   return user?.full_name || user?.username || "Vibely user";
