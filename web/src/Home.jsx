@@ -11,7 +11,7 @@ import {
 } from "./api";
 import { clearAccessToken } from "./api/client.js";
 import "./Home.css";
-import "./HomeNavigation.css";
+import "./homenavigation.css";
 import FindPeople from "./findpeople.jsx";
 import Messages from "./messages.jsx";
 
